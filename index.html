@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Game Selection UI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Select a Game</h1>
+
+  <div class="container">
+    <div class="card" onclick="playVideo('https://www.w3schools.com/html/mov_bbb.mp4')">
+      <img src="assets/images/game1.jpg">
+    </div>
+
+```
+<div class="card" onclick="playVideo('https://www.w3schools.com/html/movie.mp4')">
+  <img src="assets/images/game2.jpg">
+</div>
+
+<div class="card" onclick="playVideo('https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4')">
+  <img src="assets/images/game3.jpg">
+</div>
+
+<div class="card" onclick="playVideo('https://samplelib.com/lib/preview/mp4/sample-5s.mp4')">
+  <img src="assets/images/game4.jpg">
+</div>
+```
+
+  </div>
+
+<video id="videoPlayer" controls></video>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
